@@ -19,3 +19,4 @@ JavaScript · TypeScript · PHP/Laravel · React Native/Expo · Supabase · n8n 
 - **Expense Tracker** — Mobile/web app for construction project expenses across 6 buildings, with invoice photos, approvals, dashboards, and Excel export.
 - **Real-Estate CRM** — Lead lifecycle, automated capture and round-robin distribution, role-based access, and two-factor authentication for privileged accounts.
 - **[Daily Report Generator](https://github.com/mahmoud-a-habib/daily-report-generator)** — Runnable Python demo that turns a daily sales-activity CSV into a Markdown report with per-agent and per-project rates.
+- **[Lead Automation Demo](https://github.com/mahmoud-a-habib/lead-automation-demo)** — Runnable Python simulation of the lead pipeline: dedupe, round-robin assignment with daily caps, and instant notifications.
