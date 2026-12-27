@@ -18,3 +18,4 @@ JavaScript · TypeScript · PHP/Laravel · React Native/Expo · Supabase · n8n 
 - **Training & Qualification Tracker** — PWA for tracking airline crew certificates and expiry dates, with automated email alerts and Excel export.
 - **Expense Tracker** — Mobile/web app for construction project expenses across 6 buildings, with invoice photos, approvals, dashboards, and Excel export.
 - **Real-Estate CRM** — Lead lifecycle, automated capture and round-robin distribution, role-based access, and two-factor authentication for privileged accounts.
+- **[Daily Report Generator](https://github.com/mahmoud-a-habib/daily-report-generator)** — Runnable Python demo that turns a daily sales-activity CSV into a Markdown report with per-agent and per-project rates.
