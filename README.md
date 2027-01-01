@@ -14,6 +14,7 @@ JavaScript · TypeScript · PHP/Laravel · React Native/Expo · Supabase · n8n 
 
 ## Featured projects
 
+- **[MARASY CAFE QR Ordering System](https://github.com/mahmoud-a-habib/marasy-cafe-qr-ordering)** — QR table-ordering and cafe operations: Arabic/English PWA menu, supervisor assignment, cashier with automatic thermal invoice printing, Supabase Realtime on Cloudflare Pages.
 - **AI Customer Success & Complaint Resolution Platform** — AI decision agent that classifies support tickets, auto-replies to simple cases, and escalates high-priority cases for human approval.
 - **Training & Qualification Tracker** — PWA for tracking airline crew certificates and expiry dates, with automated email alerts and Excel export.
 - **Expense Tracker** — Mobile/web app for construction project expenses across 6 buildings, with invoice photos, approvals, dashboards, and Excel export.
